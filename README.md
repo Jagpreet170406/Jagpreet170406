@@ -73,14 +73,6 @@
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Jagpreet170406&theme=juicyfresh&no-frame=true&no-bg=true&margin-w=6&column=7" />
-</p>
-
----
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EDBB00,50:004D98,100:A50044&height=100&section=footer" />
 </p>

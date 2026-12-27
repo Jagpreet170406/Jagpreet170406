@@ -1,17 +1,29 @@
-# 🐍💜 Visca el Barça, Visca Jagpreet! 💛
+# 💙❤️ Visca el Barça, Visca Jagpreet! 💙❤️
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,35:241044,70:552583,100:B89B50&height=220&section=header&text=JAGPREET%20170406&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CYBERSECURITY%20%7C%20DIGITAL%20FORENSICS%20%7C%20AI&descAlignY=57&descSize=17" width="100%" alt="Mamba-inspired profile banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A50044,30:7B164D,60:004D98,85:1C6DD0,100:EDBB00&height=220&section=header&text=JAGPREET%20170406&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CYBERSECURITY%20%7C%20DIGITAL%20FORENSICS%20%7C%20AI&descAlignY=57&descSize=17" width="100%" alt="Jagpreet profile banner"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2800&pause=900&color=B89B50&center=true&vCenter=true&width=750&lines=THINK+BEYOND+THE+ORDINARY.;BUILDING+THE+NEXT+LINE+OF+DEFENCE.;DIGITAL+FORENSICS+%7C+CYBER+INTELLIGENCE;RUST+%7C+AI+%7C+SYSTEMS+ENGINEERING;OUTTHINK.+OUTBUILD.+OUTLAST.;M%C3%89S+QUE+UN+CLUB.+%F0%9F%90%8D" alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2800&pause=900&color=EDBB00&center=true&vCenter=true&width=750&lines=THINK+BEYOND+THE+ORDINARY.;BUILDING+THE+NEXT+LINE+OF+DEFENCE.;DIGITAL+FORENSICS+%7C+CYBER+INTELLIGENCE;RUST+%7C+AI+%7C+SYSTEMS+ENGINEERING;OUTTHINK.+OUTBUILD.+OUTLAST.;VISCA+EL+BAR%C3%87A.+%F0%9F%92%99%E2%9D%A4%EF%B8%8F" alt="Animated introduction"/>
 </p>
 
 <p align="center">
   <b>OUTTHINK. OUTBUILD. OUTLAST.</b>
   <br/>
   <i>Building with purpose. Defending with precision.</i>
+</p>
+
+---
+
+## 💻 SYSTEM INITIALIZATION
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=1500&pause=500&color=00FF41&background=0D1117&center=true&vCenter=true&width=750&lines=%3E+INITIALIZING+SYSTEM...;%3E+LOADING+CYBERSECURITY+MODULES...;%3E+ESTABLISHING+SECURE+ENVIRONMENT...;%3E+LOADING+THREAT+INTELLIGENCE...;%3E+SYSTEM+READY+%5BOK%5D" alt="Animated terminal boot sequence"/>
+</p>
+
+<p align="center">
+  <i>Initializing systems... Establishing secure connections... Loading intelligence...</i>
 </p>
 
 ---
@@ -50,17 +62,20 @@ I believe good engineering isn't just about making things work.
 ## 🏗️ THE PROJECTS
 
 ### 🔍 DARKTRACE
+
 **AI-ASSISTED DIGITAL FORENSICS**
 
 A local AI-assisted digital forensics project focused on helping investigators organise, process and analyse digital evidence.
 
 **Current focus:**
+
 - Forensic data ingestion and normalisation.
 - Evidence and artifact management.
 - Backend API engineering.
 - System integration and security hardening.
 
 ### 🐍 R3MONT
+
 **WE DON'T FOLLOW THE FUTURE. WE REBUILD IT.**
 
 An independent project ecosystem built around ambitious ideas, practical engineering and privacy-conscious technology.
@@ -95,35 +110,43 @@ An independent project ecosystem built around ambitious ideas, practical enginee
 ## 📊 THE NUMBERS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Jagpreet170406&hide_border=true&include_all_commits=true&count_private=false&bg_color=090909&title_color=B89B50&text_color=ffffff&icon_color=8A4FFF" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Jagpreet170406&layout=compact&hide_border=true&bg_color=090909&title_color=B89B50&text_color=ffffff" alt="Most used languages"/>
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Jagpreet170406&hide_border=true&include_all_commits=true&count_private=false&bg_color=0D1117&title_color=EDBB00&text_color=ffffff&icon_color=A50044" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Jagpreet170406&layout=compact&hide_border=true&bg_color=0D1117&title_color=EDBB00&text_color=ffffff" alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Jagpreet170406&hide_border=true&background=090909&ring=8A4FFF&fire=B89B50&currStreakLabel=B89B50&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="GitHub contribution streak"/>
+  <img src="https://streak-stats.demolab.com/?user=Jagpreet170406&hide_border=true&background=0D1117&ring=A50044&fire=EDBB00&currStreakLabel=EDBB00&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="GitHub contribution streak"/>
 </p>
 
 ---
 
 ## 🏟️ BEYOND THE TERMINAL
 
-- 🐍💜 FC Barcelona supporter — through every rebuild.
-- 🏆 Mamba Mentality: discipline, consistency and continuous improvement.
+- 💙❤️ FC Barcelona supporter — through every rebuild.
+- 🏆 A believer in discipline, consistency and continuous improvement.
 - 🧠 Always questioning, exploring and learning.
 - 🛠️ Build. Test. Break (ethically). Improve. Repeat.
 
 <p align="center">
-  <b>“Leave the game better than you found it.”</b>
+  <b>"Més que un perfil de GitHub."</b>
   <br/>
-  <i>— Kobe Bryant</i>
+  <i>Visca el Barça. Always. 💙❤️</i>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EDBB00,20:1C6DD0,50:004D98,80:7B164D,100:A50044&height=130&section=footer" width="100%" alt="Footer banner"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B89B50,35:552583,70:241044,100:090909&height=130&section=footer" width="100%" alt="Mamba-inspired footer"/>
+  <b>💙❤️ MÉS QUE UN PERFIL DE GITHUB. 💙❤️</b>
+  <br/>
+  <i>OUTTHINK. OUTBUILD. OUTLAST.</i>
 </p>
 
 <p align="center">
-  <b>💜🐍 MÉS QUE UN PERFIL DE GITHUB. 🐍💛</b>
-  <br/>
-  <i>Visca el Barça. Always.</i>
+  <a href="https://visitcount.itsvg.in">
+    <img src="https://komarev.com/ghpvc/?username=Jagpreet170406&icon=0&color=a50044" alt="Profile views"/>
+  </a>
 </p>
